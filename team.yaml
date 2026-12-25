@@ -1,0 +1,30 @@
+# Who is on the team, who can cover for whom, and how capacity is measured.
+hours_per_week: 40
+
+people:
+  - {name: Nina, role: Onboarding Specialist}
+  - {name: Omar, role: Implementation Specialist}
+  - {name: Lena, role: Implementation Manager}
+  - {name: Tara, role: Project Manager}
+  # Backup only: `cover_hours` is the most they can take on in a week.
+  - {name: Sam, role: Token Specialist (another team), cover_hours: 4}
+  - {name: Jo, role: Delivery Lead, cover_hours: 4}
+
+# Tried in this order. `only` limits cover to tasks containing one of the words.
+cover:
+  Nina: [{by: Omar}, {by: Lena}, {by: Jo}]
+  Omar: [{by: Nina}, {by: Lena}, {by: Tara}, {by: Jo}]
+  Lena: [{by: Tara}, {by: Sam, only: [token]}, {by: Jo}]
+  Tara: [{by: Jo}]
+
+planning:
+  weeks_shown: 12
+  weeks_to_rebalance: 6
+  min_move_hours: 2
+  max_moves: 12
+  delay_options_weeks: [2, 4]
+  max_delays: 3
+
+columns:
+  owners: Resource Names
+  support: Team Support
