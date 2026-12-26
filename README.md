@@ -2,7 +2,7 @@
 
 Reads the project plans for a whole portfolio, shows how loaded each person is every week, suggests who could take what, and says plainly what cannot be fixed by moving work around.
 
-I ran delivery for a small implementation team with 30+ projects running at any time and another 70 at different stages of the pipeline. The team was always overloaded, and most of my job was protecting it: moving what could move, and showing leadership what had to wait. At work I built an agent that gave us a daily allocation view. This is a new version written from scratch.
+I ran delivery for a small implementation team with 30+ projects running at any time and another 70 at different stages of the pipeline. The team was always overloaded, and most of my job was protecting it: moving what could move, and showing leadership what had to wait. At work I built an agent that gave us a daily allocation view and suggested moves for the PMs to approve. This is a new version written from scratch.
 
 **All data here is invented**, including people, products, customers, hours and dates.
 
