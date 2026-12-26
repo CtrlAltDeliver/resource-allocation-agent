@@ -65,7 +65,7 @@ With Claude, the names of people, projects and tasks and the load figures are se
 
 Put one `.xlsx` per project in `<folder>/plans/`, list them in `<folder>/projects.csv`, edit `team.yaml`, and pass `--data <folder>`. Plans need the columns in the samples. Hours are read from text such as `Nina - 4 hrs over 5 days`, `Tara - 1 hr per day over 2 wks` or `Nina - 1 hr per application`. Hours it cannot read stop the run with the file and row, so nothing is silently counted as zero.
 
-## Limits
+## Limitations
 
 - Holidays and time off are not included.
 - Moving a task is treated as free. The handover cost appears only in the written tradeoff.
